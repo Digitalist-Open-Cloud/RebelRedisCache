@@ -1,0 +1,29 @@
+{
+    "name": "RebelRedisCache",
+    "description": "Makes requests faster by keeping the connection to the Redis or Valkey server of Matomo's cache open between requests.",
+    "version": "5.0.0",
+    "theme": false,
+    "require": {
+        "php": ">=8.2.0",
+        "matomo": ">=5.0.0-rc1,<6.0.0-b1"
+    },
+    "authors": [
+        {
+            "name": "Digitalist",
+            "email": "cloud@digitalist.com",
+            "homepage": "https://digitalist.cloud"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/Digitalist-Open-Cloud/RebelRedisCache/issues",
+        "source": "https://github.com/Digitalist-Open-Cloud/RebelRedisCache"
+    },
+    "homepage": "https://github.com/Digitalist-Open-Cloud/RebelRedisCache",
+    "license": "GPL-3.0-or-later",
+    "keywords": [
+        "redis",
+        "valkey",
+        "cache",
+        "performance"
+    ]
+}

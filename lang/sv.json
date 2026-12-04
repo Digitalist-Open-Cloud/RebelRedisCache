@@ -1,0 +1,5 @@
+{
+    "RebelRedisCache": {
+        "PluginDescription": "Gör förfrågningar snabbare genom att hålla anslutningen till Redis- eller Valkey-servern för Matomos cache öppen mellan förfrågningar."
+    }
+}

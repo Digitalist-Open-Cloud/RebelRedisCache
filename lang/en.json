@@ -1,0 +1,5 @@
+{
+    "RebelRedisCache": {
+        "PluginDescription": "Makes requests faster by keeping the connection to the Redis or Valkey server of Matomo's cache open between requests."
+    }
+}

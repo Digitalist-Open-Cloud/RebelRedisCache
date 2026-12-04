@@ -1,0 +1,12 @@
+parameters:
+    level: 5
+    phpVersion: 80200
+    paths:
+        - .
+    excludePaths:
+        - tests/*
+        - github-action-tests (?)
+    bootstrapFiles:
+        - ../../bootstrap-phpstan.php
+    universalObjectCratesClasses:
+        - Piwik\Config
