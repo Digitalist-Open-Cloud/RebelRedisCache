@@ -1,0 +1,42 @@
+publiccodeYmlVersion: "0"
+
+name: "Rebel Redis Cache"
+url: "https://github.com/Digitalist-Open-Cloud/RebelRedisCache"
+platforms:
+  - web
+categories:
+  - it-management
+developmentStatus: stable
+softwareType: addon
+
+organisation:
+  uri: "https://digitalist.cloud"
+  name: Digitalist Open Cloud
+
+description:
+  en:
+    shortDescription: "Makes Matomo faster by keeping the connection to the Redis or Valkey server of its cache open between requests."
+    longDescription: |
+      Matomo opens a new connection to its cache server for every request, logs in and selects
+      the database. With Rebel Redis Cache each PHP worker opens the connection once and uses
+      it for the requests that follow. There is nothing to configure: the plugin reads the
+      same settings as Matomo does.
+    features:
+      - "Persistent connections to Redis or Valkey"
+      - "Nothing to configure"
+      - "Uses the cache settings Matomo already has"
+
+legal:
+  license: GPL-3.0-or-later
+
+maintenance:
+  type: internal
+  contacts:
+    - name: Digitalist Open Cloud
+      email: cloud@digitalist.com
+
+localisation:
+  localisationReady: true
+  availableLanguages:
+    - en
+    - sv
